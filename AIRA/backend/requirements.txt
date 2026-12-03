@@ -1,0 +1,35 @@
+
+# Web framework
+fastapi
+
+# ASGI application server
+uvicorn[standard]
+
+# Database ORM
+sqlalchemy
+
+# PostgreSQL driver
+psycopg[binary]
+
+# Data validation
+pydantic
+
+# Application configuration
+pydantic-settings
+python-dotenv
+
+# Testing
+pytest
+httpx
+python-docx==1.2.0
+
+# Vector database
+chromadb==1.5.9
+
+# Model Context Protocol
+mcp[cli]>=2.0,<3
+
+PyJWT>=2.10,<3
+pwdlib[argon2]>=0.2,<1
+
+python-multipart

@@ -1,0 +1,16 @@
+{
+  "project": "AIRA",
+  "dataset_version": "synthetic-v1",
+  "generated_at": "2026-11-19",
+  "counts": {
+    "services": 5,
+    "deployments": 30,
+    "incidents": 50,
+    "application_logs": 500,
+    "service_health": 100,
+    "runbooks": 10,
+    "historical_incident_documents": 10,
+    "evaluation_cases": 30
+  },
+  "note": "All data is synthetic. Ground-truth fields are evaluation-only."
+}

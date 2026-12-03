@@ -1,0 +1,501 @@
+log_id,incident_id,service_name,logged_at,level,logger,message,trace_id
+LOG-5001,INC-1001,customer-service,2026-10-01T08:00:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-126225
+LOG-5002,INC-1002,customer-service,2026-10-01T11:20:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-388389
+LOG-5003,INC-1003,notification-service,2026-10-02T14:40:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-334053
+LOG-5004,INC-1004,order-service,2026-10-02T18:00:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-872246
+LOG-5005,INC-1005,payment-service,2026-10-03T11:20:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-809570
+LOG-5006,INC-1006,order-service,2026-10-03T14:40:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-671858
+LOG-5007,INC-1007,inventory-service,2026-10-04T18:00:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-719176
+LOG-5008,INC-1008,payment-service,2026-10-04T11:20:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-133326
+LOG-5009,INC-1009,payment-service,2026-10-05T14:40:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-198246
+LOG-5010,INC-1010,inventory-service,2026-10-05T17:00:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-343962
+LOG-5011,INC-1011,customer-service,2026-10-06T10:20:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-688508
+LOG-5012,INC-1012,customer-service,2026-10-06T13:40:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-850800
+LOG-5013,INC-1013,notification-service,2026-10-07T17:00:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-835392
+LOG-5014,INC-1014,order-service,2026-10-07T20:20:00,WARN,order-service.synthetic,Container memory pressure warning,trace-539898
+LOG-5015,INC-1015,payment-service,2026-10-08T10:40:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-571029
+LOG-5016,INC-1016,order-service,2026-10-08T14:00:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-391704
+LOG-5017,INC-1017,inventory-service,2026-10-09T17:20:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-895667
+LOG-5018,INC-1018,payment-service,2026-10-09T10:40:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-832052
+LOG-5019,INC-1019,payment-service,2026-10-10T13:00:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-456778
+LOG-5020,INC-1020,inventory-service,2026-10-10T16:20:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-263032
+LOG-5021,INC-1021,customer-service,2026-10-11T09:40:00,ERROR,customer-service.synthetic,SQLTransientConnectionException: Connection acquisition timed out,trace-900581
+LOG-5022,INC-1022,customer-service,2026-10-11T13:00:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-207175
+LOG-5023,INC-1023,notification-service,2026-10-12T16:20:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-498382
+LOG-5024,INC-1024,order-service,2026-10-12T19:40:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-476417
+LOG-5025,INC-1025,payment-service,2026-10-13T13:00:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-733052
+LOG-5026,INC-1026,order-service,2026-10-13T16:20:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-946335
+LOG-5027,INC-1027,inventory-service,2026-10-14T18:40:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-865179
+LOG-5028,INC-1028,payment-service,2026-10-14T12:00:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-662275
+LOG-5029,INC-1029,payment-service,2026-10-15T12:20:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-496922
+LOG-5030,INC-1030,inventory-service,2026-10-15T15:40:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-678856
+LOG-5031,INC-1031,customer-service,2026-10-16T09:00:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-969693
+LOG-5032,INC-1032,customer-service,2026-10-16T12:20:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-748564
+LOG-5033,INC-1033,notification-service,2026-10-17T15:40:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-705397
+LOG-5034,INC-1034,order-service,2026-10-17T19:00:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-838797
+LOG-5035,INC-1035,payment-service,2026-10-18T12:20:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-148050
+LOG-5036,INC-1036,order-service,2026-10-18T14:40:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-338968
+LOG-5037,INC-1037,inventory-service,2026-10-19T18:00:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-183667
+LOG-5038,INC-1038,payment-service,2026-10-19T11:20:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-205907
+LOG-5039,INC-1039,payment-service,2026-10-20T14:40:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-391476
+LOG-5040,INC-1040,inventory-service,2026-10-20T18:00:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-766563
+LOG-5041,INC-1041,customer-service,2026-10-21T11:20:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-270555
+LOG-5042,INC-1042,customer-service,2026-10-21T14:40:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-472528
+LOG-5043,INC-1043,notification-service,2026-10-22T15:00:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-802729
+LOG-5044,INC-1044,order-service,2026-10-22T17:20:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-835911
+LOG-5045,INC-1045,payment-service,2026-10-23T10:40:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-779514
+LOG-5046,INC-1046,order-service,2026-10-23T14:00:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-738720
+LOG-5047,INC-1047,inventory-service,2026-10-24T17:20:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-279451
+LOG-5048,INC-1048,payment-service,2026-10-24T10:40:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-864544
+LOG-5049,INC-1049,payment-service,2026-10-25T14:00:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-271339
+LOG-5050,INC-1050,inventory-service,2026-10-25T17:20:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-497887
+LOG-5051,INC-1001,customer-service,2026-10-01T09:50:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-771088
+LOG-5052,INC-1002,customer-service,2026-10-01T13:10:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-684004
+LOG-5053,INC-1003,notification-service,2026-10-02T16:30:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-817870
+LOG-5054,INC-1004,order-service,2026-10-02T19:50:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-983794
+LOG-5055,INC-1005,payment-service,2026-10-03T13:10:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-340174
+LOG-5056,INC-1006,order-service,2026-10-03T16:30:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-944151
+LOG-5057,INC-1007,inventory-service,2026-10-04T16:50:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-520651
+LOG-5058,INC-1008,payment-service,2026-10-04T10:10:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-169403
+LOG-5059,INC-1009,payment-service,2026-10-05T13:30:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-694731
+LOG-5060,INC-1010,inventory-service,2026-10-05T15:50:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-429963
+LOG-5061,INC-1011,customer-service,2026-10-06T09:10:00,ERROR,customer-service.synthetic,SQLTransientConnectionException: Connection acquisition timed out,trace-787277
+LOG-5062,INC-1012,customer-service,2026-10-06T12:30:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-514850
+LOG-5063,INC-1013,notification-service,2026-10-07T15:50:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-581141
+LOG-5064,INC-1014,order-service,2026-10-07T19:10:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-377746
+LOG-5065,INC-1015,payment-service,2026-10-08T12:30:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-358607
+LOG-5066,INC-1016,order-service,2026-10-08T15:50:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-688637
+LOG-5067,INC-1017,inventory-service,2026-10-09T19:10:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-375504
+LOG-5068,INC-1018,payment-service,2026-10-09T12:30:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-712982
+LOG-5069,INC-1019,payment-service,2026-10-10T14:50:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-711878
+LOG-5070,INC-1020,inventory-service,2026-10-10T18:10:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-479580
+LOG-5071,INC-1021,customer-service,2026-10-11T08:30:00,ERROR,customer-service.synthetic,SQLTransientConnectionException: Connection acquisition timed out,trace-245051
+LOG-5072,INC-1022,customer-service,2026-10-11T11:50:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-617488
+LOG-5073,INC-1023,notification-service,2026-10-12T15:10:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-892495
+LOG-5074,INC-1024,order-service,2026-10-12T18:30:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-214975
+LOG-5075,INC-1025,payment-service,2026-10-13T11:50:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-757924
+LOG-5076,INC-1026,order-service,2026-10-13T15:10:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-930555
+LOG-5077,INC-1027,inventory-service,2026-10-14T17:30:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-542666
+LOG-5078,INC-1028,payment-service,2026-10-14T10:50:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-166613
+LOG-5079,INC-1029,payment-service,2026-10-15T14:10:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-500156
+LOG-5080,INC-1030,inventory-service,2026-10-15T17:30:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-590785
+LOG-5081,INC-1031,customer-service,2026-10-16T10:50:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-680099
+LOG-5082,INC-1032,customer-service,2026-10-16T14:10:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-813328
+LOG-5083,INC-1033,notification-service,2026-10-17T17:30:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-220116
+LOG-5084,INC-1034,order-service,2026-10-17T20:50:00,WARN,order-service.synthetic,Container memory pressure warning,trace-663054
+LOG-5085,INC-1035,payment-service,2026-10-18T11:10:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-905934
+LOG-5086,INC-1036,order-service,2026-10-18T13:30:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-456699
+LOG-5087,INC-1037,inventory-service,2026-10-19T16:50:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-407757
+LOG-5088,INC-1038,payment-service,2026-10-19T10:10:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-265840
+LOG-5089,INC-1039,payment-service,2026-10-20T13:30:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-103402
+LOG-5090,INC-1040,inventory-service,2026-10-20T16:50:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-854639
+LOG-5091,INC-1041,customer-service,2026-10-21T10:10:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-624902
+LOG-5092,INC-1042,customer-service,2026-10-21T13:30:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-632342
+LOG-5093,INC-1043,notification-service,2026-10-22T16:50:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-755674
+LOG-5094,INC-1044,order-service,2026-10-22T19:10:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-982554
+LOG-5095,INC-1045,payment-service,2026-10-23T12:30:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-632323
+LOG-5096,INC-1046,order-service,2026-10-23T15:50:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-308573
+LOG-5097,INC-1047,inventory-service,2026-10-24T19:10:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-492077
+LOG-5098,INC-1048,payment-service,2026-10-24T09:30:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-665579
+LOG-5099,INC-1049,payment-service,2026-10-25T12:50:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-100599
+LOG-5100,INC-1050,inventory-service,2026-10-25T16:10:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-439902
+LOG-5101,INC-1001,customer-service,2026-10-01T08:40:00,ERROR,customer-service.synthetic,HTTP 500 returned by /api/customer/orders,trace-120422
+LOG-5102,INC-1002,customer-service,2026-10-01T12:00:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-480612
+LOG-5103,INC-1003,notification-service,2026-10-02T15:20:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-351083
+LOG-5104,INC-1004,order-service,2026-10-02T18:40:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-352572
+LOG-5105,INC-1005,payment-service,2026-10-03T12:00:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-182582
+LOG-5106,INC-1006,order-service,2026-10-03T15:20:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-867460
+LOG-5107,INC-1007,inventory-service,2026-10-04T18:40:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-955662
+LOG-5108,INC-1008,payment-service,2026-10-04T12:00:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-897549
+LOG-5109,INC-1009,payment-service,2026-10-05T15:20:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-903035
+LOG-5110,INC-1010,inventory-service,2026-10-05T17:40:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-234628
+LOG-5111,INC-1011,customer-service,2026-10-06T11:00:00,ERROR,customer-service.synthetic,HTTP 500 returned by /api/customer/orders,trace-676510
+LOG-5112,INC-1012,customer-service,2026-10-06T11:20:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-377932
+LOG-5113,INC-1013,notification-service,2026-10-07T14:40:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-736059
+LOG-5114,INC-1014,order-service,2026-10-07T18:00:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-322086
+LOG-5115,INC-1015,payment-service,2026-10-08T11:20:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-891952
+LOG-5116,INC-1016,order-service,2026-10-08T14:40:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-823378
+LOG-5117,INC-1017,inventory-service,2026-10-09T18:00:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-847581
+LOG-5118,INC-1018,payment-service,2026-10-09T11:20:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-518373
+LOG-5119,INC-1019,payment-service,2026-10-10T13:40:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-781446
+LOG-5120,INC-1020,inventory-service,2026-10-10T17:00:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-559381
+LOG-5121,INC-1021,customer-service,2026-10-11T10:20:00,ERROR,customer-service.synthetic,HTTP 500 returned by /api/customer/orders,trace-226882
+LOG-5122,INC-1022,customer-service,2026-10-11T13:40:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-335612
+LOG-5123,INC-1023,notification-service,2026-10-12T17:00:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-454508
+LOG-5124,INC-1024,order-service,2026-10-12T20:20:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-716886
+LOG-5125,INC-1025,payment-service,2026-10-13T13:40:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-341292
+LOG-5126,INC-1026,order-service,2026-10-13T14:00:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-330914
+LOG-5127,INC-1027,inventory-service,2026-10-14T16:20:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-174441
+LOG-5128,INC-1028,payment-service,2026-10-14T09:40:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-761759
+LOG-5129,INC-1029,payment-service,2026-10-15T13:00:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-340062
+LOG-5130,INC-1030,inventory-service,2026-10-15T16:20:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-132938
+LOG-5131,INC-1031,customer-service,2026-10-16T09:40:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-174299
+LOG-5132,INC-1032,customer-service,2026-10-16T13:00:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-349565
+LOG-5133,INC-1033,notification-service,2026-10-17T16:20:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-801474
+LOG-5134,INC-1034,order-service,2026-10-17T19:40:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-324643
+LOG-5135,INC-1035,payment-service,2026-10-18T13:00:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-238739
+LOG-5136,INC-1036,order-service,2026-10-18T15:20:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-698782
+LOG-5137,INC-1037,inventory-service,2026-10-19T18:40:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-595631
+LOG-5138,INC-1038,payment-service,2026-10-19T12:00:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-922733
+LOG-5139,INC-1039,payment-service,2026-10-20T15:20:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-946721
+LOG-5140,INC-1040,inventory-service,2026-10-20T15:40:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-299659
+LOG-5141,INC-1041,customer-service,2026-10-21T09:00:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-201639
+LOG-5142,INC-1042,customer-service,2026-10-21T12:20:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-551989
+LOG-5143,INC-1043,notification-service,2026-10-22T15:40:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-544154
+LOG-5144,INC-1044,order-service,2026-10-22T18:00:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-589710
+LOG-5145,INC-1045,payment-service,2026-10-23T11:20:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-156802
+LOG-5146,INC-1046,order-service,2026-10-23T14:40:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-785197
+LOG-5147,INC-1047,inventory-service,2026-10-24T18:00:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-203198
+LOG-5148,INC-1048,payment-service,2026-10-24T11:20:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-522179
+LOG-5149,INC-1049,payment-service,2026-10-25T14:40:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-455784
+LOG-5150,INC-1050,inventory-service,2026-10-25T18:00:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-360735
+LOG-5151,INC-1001,customer-service,2026-10-01T10:30:00,ERROR,customer-service.synthetic,SQLTransientConnectionException: Connection acquisition timed out,trace-299448
+LOG-5152,INC-1002,customer-service,2026-10-01T13:50:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-570405
+LOG-5153,INC-1003,notification-service,2026-10-02T17:10:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-542374
+LOG-5154,INC-1004,order-service,2026-10-02T17:30:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-392075
+LOG-5155,INC-1005,payment-service,2026-10-03T10:50:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-361941
+LOG-5156,INC-1006,order-service,2026-10-03T14:10:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-564656
+LOG-5157,INC-1007,inventory-service,2026-10-04T17:30:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-202664
+LOG-5158,INC-1008,payment-service,2026-10-04T10:50:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-783823
+LOG-5159,INC-1009,payment-service,2026-10-05T14:10:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-976638
+LOG-5160,INC-1010,inventory-service,2026-10-05T16:30:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-197793
+LOG-5161,INC-1011,customer-service,2026-10-06T09:50:00,ERROR,customer-service.synthetic,SQLTransientConnectionException: Connection acquisition timed out,trace-274389
+LOG-5162,INC-1012,customer-service,2026-10-06T13:10:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-609231
+LOG-5163,INC-1013,notification-service,2026-10-07T16:30:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-324130
+LOG-5164,INC-1014,order-service,2026-10-07T19:50:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-161483
+LOG-5165,INC-1015,payment-service,2026-10-08T13:10:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-497382
+LOG-5166,INC-1016,order-service,2026-10-08T16:30:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-509386
+LOG-5167,INC-1017,inventory-service,2026-10-09T19:50:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-922157
+LOG-5168,INC-1018,payment-service,2026-10-09T10:10:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-399105
+LOG-5169,INC-1019,payment-service,2026-10-10T12:30:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-830429
+LOG-5170,INC-1020,inventory-service,2026-10-10T15:50:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-921414
+LOG-5171,INC-1021,customer-service,2026-10-11T09:10:00,ERROR,customer-service.synthetic,HTTP 500 returned by /api/customer/orders,trace-262316
+LOG-5172,INC-1022,customer-service,2026-10-11T12:30:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-411120
+LOG-5173,INC-1023,notification-service,2026-10-12T15:50:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-161324
+LOG-5174,INC-1024,order-service,2026-10-12T19:10:00,WARN,order-service.synthetic,Container memory pressure warning,trace-871476
+LOG-5175,INC-1025,payment-service,2026-10-13T12:30:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-163918
+LOG-5176,INC-1026,order-service,2026-10-13T15:50:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-428838
+LOG-5177,INC-1027,inventory-service,2026-10-14T18:10:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-152578
+LOG-5178,INC-1028,payment-service,2026-10-14T11:30:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-599948
+LOG-5179,INC-1029,payment-service,2026-10-15T14:50:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-994141
+LOG-5180,INC-1030,inventory-service,2026-10-15T18:10:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-265080
+LOG-5181,INC-1031,customer-service,2026-10-16T08:30:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-632496
+LOG-5182,INC-1032,customer-service,2026-10-16T11:50:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-992697
+LOG-5183,INC-1033,notification-service,2026-10-17T15:10:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-171849
+LOG-5184,INC-1034,order-service,2026-10-17T18:30:00,WARN,order-service.synthetic,Container memory pressure warning,trace-171262
+LOG-5185,INC-1035,payment-service,2026-10-18T11:50:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-346629
+LOG-5186,INC-1036,order-service,2026-10-18T14:10:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-225710
+LOG-5187,INC-1037,inventory-service,2026-10-19T17:30:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-358175
+LOG-5188,INC-1038,payment-service,2026-10-19T10:50:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-723398
+LOG-5189,INC-1039,payment-service,2026-10-20T14:10:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-749468
+LOG-5190,INC-1040,inventory-service,2026-10-20T17:30:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-539589
+LOG-5191,INC-1041,customer-service,2026-10-21T10:50:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-373432
+LOG-5192,INC-1042,customer-service,2026-10-21T14:10:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-802258
+LOG-5193,INC-1043,notification-service,2026-10-22T17:30:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-429445
+LOG-5194,INC-1044,order-service,2026-10-22T19:50:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-378517
+LOG-5195,INC-1045,payment-service,2026-10-23T10:10:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-237235
+LOG-5196,INC-1046,order-service,2026-10-23T13:30:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-776856
+LOG-5197,INC-1047,inventory-service,2026-10-24T16:50:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-579434
+LOG-5198,INC-1048,payment-service,2026-10-24T10:10:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-888387
+LOG-5199,INC-1049,payment-service,2026-10-25T13:30:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-109767
+LOG-5200,INC-1050,inventory-service,2026-10-25T16:50:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-751332
+LOG-5201,INC-1001,customer-service,2026-10-01T09:20:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-176819
+LOG-5202,INC-1002,customer-service,2026-10-01T12:40:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-323508
+LOG-5203,INC-1003,notification-service,2026-10-02T16:00:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-378082
+LOG-5204,INC-1004,order-service,2026-10-02T19:20:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-465962
+LOG-5205,INC-1005,payment-service,2026-10-03T12:40:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-356150
+LOG-5206,INC-1006,order-service,2026-10-03T16:00:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-398830
+LOG-5207,INC-1007,inventory-service,2026-10-04T19:20:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-559469
+LOG-5208,INC-1008,payment-service,2026-10-04T12:40:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-837715
+LOG-5209,INC-1009,payment-service,2026-10-05T13:00:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-741390
+LOG-5210,INC-1010,inventory-service,2026-10-05T15:20:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-654634
+LOG-5211,INC-1011,customer-service,2026-10-06T08:40:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-800305
+LOG-5212,INC-1012,customer-service,2026-10-06T12:00:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-413921
+LOG-5213,INC-1013,notification-service,2026-10-07T15:20:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-208618
+LOG-5214,INC-1014,order-service,2026-10-07T18:40:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-377312
+LOG-5215,INC-1015,payment-service,2026-10-08T12:00:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-212235
+LOG-5216,INC-1016,order-service,2026-10-08T15:20:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-680097
+LOG-5217,INC-1017,inventory-service,2026-10-09T18:40:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-385577
+LOG-5218,INC-1018,payment-service,2026-10-09T12:00:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-734210
+LOG-5219,INC-1019,payment-service,2026-10-10T14:20:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-852470
+LOG-5220,INC-1020,inventory-service,2026-10-10T17:40:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-313487
+LOG-5221,INC-1021,customer-service,2026-10-11T11:00:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-629959
+LOG-5222,INC-1022,customer-service,2026-10-11T14:20:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-363319
+LOG-5223,INC-1023,notification-service,2026-10-12T14:40:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-196781
+LOG-5224,INC-1024,order-service,2026-10-12T18:00:00,WARN,order-service.synthetic,Container memory pressure warning,trace-544151
+LOG-5225,INC-1025,payment-service,2026-10-13T11:20:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-146228
+LOG-5226,INC-1026,order-service,2026-10-13T14:40:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-449759
+LOG-5227,INC-1027,inventory-service,2026-10-14T17:00:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-768061
+LOG-5228,INC-1028,payment-service,2026-10-14T10:20:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-269430
+LOG-5229,INC-1029,payment-service,2026-10-15T13:40:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-563298
+LOG-5230,INC-1030,inventory-service,2026-10-15T17:00:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-839945
+LOG-5231,INC-1031,customer-service,2026-10-16T10:20:00,ERROR,customer-service.synthetic,HTTP 500 returned by /api/customer/orders,trace-688153
+LOG-5232,INC-1032,customer-service,2026-10-16T13:40:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-217308
+LOG-5233,INC-1033,notification-service,2026-10-17T17:00:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-824586
+LOG-5234,INC-1034,order-service,2026-10-17T20:20:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-672092
+LOG-5235,INC-1035,payment-service,2026-10-18T13:40:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-975136
+LOG-5236,INC-1036,order-service,2026-10-18T16:00:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-710805
+LOG-5237,INC-1037,inventory-service,2026-10-19T16:20:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-255287
+LOG-5238,INC-1038,payment-service,2026-10-19T09:40:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-233636
+LOG-5239,INC-1039,payment-service,2026-10-20T13:00:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-423232
+LOG-5240,INC-1040,inventory-service,2026-10-20T16:20:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-934794
+LOG-5241,INC-1041,customer-service,2026-10-21T09:40:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-475190
+LOG-5242,INC-1042,customer-service,2026-10-21T13:00:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-815198
+LOG-5243,INC-1043,notification-service,2026-10-22T16:20:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-799330
+LOG-5244,INC-1044,order-service,2026-10-22T18:40:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-470858
+LOG-5245,INC-1045,payment-service,2026-10-23T12:00:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-526117
+LOG-5246,INC-1046,order-service,2026-10-23T15:20:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-885884
+LOG-5247,INC-1047,inventory-service,2026-10-24T18:40:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-348237
+LOG-5248,INC-1048,payment-service,2026-10-24T12:00:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-938742
+LOG-5249,INC-1049,payment-service,2026-10-25T15:20:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-532322
+LOG-5250,INC-1050,inventory-service,2026-10-25T18:40:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-288073
+LOG-5251,INC-1001,customer-service,2026-10-01T08:10:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-920391
+LOG-5252,INC-1002,customer-service,2026-10-01T11:30:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-941204
+LOG-5253,INC-1003,notification-service,2026-10-02T14:50:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-870763
+LOG-5254,INC-1004,order-service,2026-10-02T18:10:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-379766
+LOG-5255,INC-1005,payment-service,2026-10-03T11:30:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-925622
+LOG-5256,INC-1006,order-service,2026-10-03T14:50:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-213346
+LOG-5257,INC-1007,inventory-service,2026-10-04T18:10:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-140605
+LOG-5258,INC-1008,payment-service,2026-10-04T11:30:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-333238
+LOG-5259,INC-1009,payment-service,2026-10-05T14:50:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-956253
+LOG-5260,INC-1010,inventory-service,2026-10-05T17:10:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-466643
+LOG-5261,INC-1011,customer-service,2026-10-06T10:30:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-960394
+LOG-5262,INC-1012,customer-service,2026-10-06T13:50:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-333752
+LOG-5263,INC-1013,notification-service,2026-10-07T17:10:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-792094
+LOG-5264,INC-1014,order-service,2026-10-07T20:30:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-517821
+LOG-5265,INC-1015,payment-service,2026-10-08T10:50:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-392136
+LOG-5266,INC-1016,order-service,2026-10-08T14:10:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-910891
+LOG-5267,INC-1017,inventory-service,2026-10-09T17:30:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-468203
+LOG-5268,INC-1018,payment-service,2026-10-09T10:50:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-634150
+LOG-5269,INC-1019,payment-service,2026-10-10T13:10:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-812526
+LOG-5270,INC-1020,inventory-service,2026-10-10T16:30:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-447235
+LOG-5271,INC-1021,customer-service,2026-10-11T09:50:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-220944
+LOG-5272,INC-1022,customer-service,2026-10-11T13:10:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-287241
+LOG-5273,INC-1023,notification-service,2026-10-12T16:30:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-378361
+LOG-5274,INC-1024,order-service,2026-10-12T19:50:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-213668
+LOG-5275,INC-1025,payment-service,2026-10-13T13:10:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-555673
+LOG-5276,INC-1026,order-service,2026-10-13T16:30:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-863934
+LOG-5277,INC-1027,inventory-service,2026-10-14T18:50:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-557592
+LOG-5278,INC-1028,payment-service,2026-10-14T09:10:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-636265
+LOG-5279,INC-1029,payment-service,2026-10-15T12:30:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-503906
+LOG-5280,INC-1030,inventory-service,2026-10-15T15:50:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-299312
+LOG-5281,INC-1031,customer-service,2026-10-16T09:10:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-146542
+LOG-5282,INC-1032,customer-service,2026-10-16T12:30:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-557239
+LOG-5283,INC-1033,notification-service,2026-10-17T15:50:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-645175
+LOG-5284,INC-1034,order-service,2026-10-17T19:10:00,WARN,order-service.synthetic,Container memory pressure warning,trace-820221
+LOG-5285,INC-1035,payment-service,2026-10-18T12:30:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-877991
+LOG-5286,INC-1036,order-service,2026-10-18T14:50:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-803204
+LOG-5287,INC-1037,inventory-service,2026-10-19T18:10:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-481913
+LOG-5288,INC-1038,payment-service,2026-10-19T11:30:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-173372
+LOG-5289,INC-1039,payment-service,2026-10-20T14:50:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-446239
+LOG-5290,INC-1040,inventory-service,2026-10-20T18:10:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-429164
+LOG-5291,INC-1041,customer-service,2026-10-21T11:30:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-854717
+LOG-5292,INC-1042,customer-service,2026-10-21T11:50:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-631756
+LOG-5293,INC-1043,notification-service,2026-10-22T15:10:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-799287
+LOG-5294,INC-1044,order-service,2026-10-22T17:30:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-442027
+LOG-5295,INC-1045,payment-service,2026-10-23T10:50:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-831076
+LOG-5296,INC-1046,order-service,2026-10-23T14:10:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-681343
+LOG-5297,INC-1047,inventory-service,2026-10-24T17:30:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-301158
+LOG-5298,INC-1048,payment-service,2026-10-24T10:50:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-797229
+LOG-5299,INC-1049,payment-service,2026-10-25T14:10:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-810219
+LOG-5300,INC-1050,inventory-service,2026-10-25T17:30:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-282480
+LOG-5301,INC-1001,customer-service,2026-10-01T10:00:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-525800
+LOG-5302,INC-1002,customer-service,2026-10-01T13:20:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-974224
+LOG-5303,INC-1003,notification-service,2026-10-02T16:40:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-418635
+LOG-5304,INC-1004,order-service,2026-10-02T20:00:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-320392
+LOG-5305,INC-1005,payment-service,2026-10-03T13:20:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-923927
+LOG-5306,INC-1006,order-service,2026-10-03T13:40:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-736130
+LOG-5307,INC-1007,inventory-service,2026-10-04T17:00:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-437902
+LOG-5308,INC-1008,payment-service,2026-10-04T10:20:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-563246
+LOG-5309,INC-1009,payment-service,2026-10-05T13:40:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-808446
+LOG-5310,INC-1010,inventory-service,2026-10-05T16:00:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-636004
+LOG-5311,INC-1011,customer-service,2026-10-06T09:20:00,ERROR,customer-service.synthetic,HTTP 500 returned by /api/customer/orders,trace-932291
+LOG-5312,INC-1012,customer-service,2026-10-06T12:40:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-277934
+LOG-5313,INC-1013,notification-service,2026-10-07T16:00:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-188914
+LOG-5314,INC-1014,order-service,2026-10-07T19:20:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-640490
+LOG-5315,INC-1015,payment-service,2026-10-08T12:40:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-763686
+LOG-5316,INC-1016,order-service,2026-10-08T16:00:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-451470
+LOG-5317,INC-1017,inventory-service,2026-10-09T19:20:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-958179
+LOG-5318,INC-1018,payment-service,2026-10-09T12:40:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-805477
+LOG-5319,INC-1019,payment-service,2026-10-10T15:00:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-335552
+LOG-5320,INC-1020,inventory-service,2026-10-10T15:20:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-254511
+LOG-5321,INC-1021,customer-service,2026-10-11T08:40:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-148458
+LOG-5322,INC-1022,customer-service,2026-10-11T12:00:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-598216
+LOG-5323,INC-1023,notification-service,2026-10-12T15:20:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-991014
+LOG-5324,INC-1024,order-service,2026-10-12T18:40:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-577538
+LOG-5325,INC-1025,payment-service,2026-10-13T12:00:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-760356
+LOG-5326,INC-1026,order-service,2026-10-13T15:20:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-303880
+LOG-5327,INC-1027,inventory-service,2026-10-14T17:40:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-830180
+LOG-5328,INC-1028,payment-service,2026-10-14T11:00:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-618392
+LOG-5329,INC-1029,payment-service,2026-10-15T14:20:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-355836
+LOG-5330,INC-1030,inventory-service,2026-10-15T17:40:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-787926
+LOG-5331,INC-1031,customer-service,2026-10-16T11:00:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-887443
+LOG-5332,INC-1032,customer-service,2026-10-16T14:20:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-916232
+LOG-5333,INC-1033,notification-service,2026-10-17T17:40:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-329471
+LOG-5334,INC-1034,order-service,2026-10-17T18:00:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-943170
+LOG-5335,INC-1035,payment-service,2026-10-18T11:20:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-643118
+LOG-5336,INC-1036,order-service,2026-10-18T13:40:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-152657
+LOG-5337,INC-1037,inventory-service,2026-10-19T17:00:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-361303
+LOG-5338,INC-1038,payment-service,2026-10-19T10:20:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-578634
+LOG-5339,INC-1039,payment-service,2026-10-20T13:40:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-940346
+LOG-5340,INC-1040,inventory-service,2026-10-20T17:00:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-800005
+LOG-5341,INC-1041,customer-service,2026-10-21T10:20:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-891937
+LOG-5342,INC-1042,customer-service,2026-10-21T13:40:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-742412
+LOG-5343,INC-1043,notification-service,2026-10-22T17:00:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-629298
+LOG-5344,INC-1044,order-service,2026-10-22T19:20:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-970914
+LOG-5345,INC-1045,payment-service,2026-10-23T12:40:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-567574
+LOG-5346,INC-1046,order-service,2026-10-23T16:00:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-879779
+LOG-5347,INC-1047,inventory-service,2026-10-24T19:20:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-571932
+LOG-5348,INC-1048,payment-service,2026-10-24T09:40:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-888295
+LOG-5349,INC-1049,payment-service,2026-10-25T13:00:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-980660
+LOG-5350,INC-1050,inventory-service,2026-10-25T16:20:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-390782
+LOG-5351,INC-1001,customer-service,2026-10-01T08:50:00,ERROR,customer-service.synthetic,HTTP 500 returned by /api/customer/orders,trace-757193
+LOG-5352,INC-1002,customer-service,2026-10-01T12:10:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-387936
+LOG-5353,INC-1003,notification-service,2026-10-02T15:30:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-181247
+LOG-5354,INC-1004,order-service,2026-10-02T18:50:00,WARN,order-service.synthetic,Container memory pressure warning,trace-399607
+LOG-5355,INC-1005,payment-service,2026-10-03T12:10:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-384913
+LOG-5356,INC-1006,order-service,2026-10-03T15:30:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-435239
+LOG-5357,INC-1007,inventory-service,2026-10-04T18:50:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-184491
+LOG-5358,INC-1008,payment-service,2026-10-04T12:10:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-258157
+LOG-5359,INC-1009,payment-service,2026-10-05T15:30:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-501641
+LOG-5360,INC-1010,inventory-service,2026-10-05T17:50:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-260227
+LOG-5361,INC-1011,customer-service,2026-10-06T08:10:00,ERROR,customer-service.synthetic,SQLTransientConnectionException: Connection acquisition timed out,trace-167348
+LOG-5362,INC-1012,customer-service,2026-10-06T11:30:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-527398
+LOG-5363,INC-1013,notification-service,2026-10-07T14:50:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-668969
+LOG-5364,INC-1014,order-service,2026-10-07T18:10:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-535970
+LOG-5365,INC-1015,payment-service,2026-10-08T11:30:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-316881
+LOG-5366,INC-1016,order-service,2026-10-08T14:50:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-508396
+LOG-5367,INC-1017,inventory-service,2026-10-09T18:10:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-829308
+LOG-5368,INC-1018,payment-service,2026-10-09T11:30:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-998348
+LOG-5369,INC-1019,payment-service,2026-10-10T13:50:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-498858
+LOG-5370,INC-1020,inventory-service,2026-10-10T17:10:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-106182
+LOG-5371,INC-1021,customer-service,2026-10-11T10:30:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-413118
+LOG-5372,INC-1022,customer-service,2026-10-11T13:50:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-994905
+LOG-5373,INC-1023,notification-service,2026-10-12T17:10:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-664365
+LOG-5374,INC-1024,order-service,2026-10-12T20:30:00,WARN,order-service.synthetic,Container memory pressure warning,trace-870319
+LOG-5375,INC-1025,payment-service,2026-10-13T10:50:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-938722
+LOG-5376,INC-1026,order-service,2026-10-13T14:10:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-331251
+LOG-5377,INC-1027,inventory-service,2026-10-14T16:30:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-330080
+LOG-5378,INC-1028,payment-service,2026-10-14T09:50:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-557007
+LOG-5379,INC-1029,payment-service,2026-10-15T13:10:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-130434
+LOG-5380,INC-1030,inventory-service,2026-10-15T16:30:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-452457
+LOG-5381,INC-1031,customer-service,2026-10-16T09:50:00,ERROR,customer-service.synthetic,HTTP 500 returned by /api/customer/orders,trace-859359
+LOG-5382,INC-1032,customer-service,2026-10-16T13:10:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-981334
+LOG-5383,INC-1033,notification-service,2026-10-17T16:30:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-233827
+LOG-5384,INC-1034,order-service,2026-10-17T19:50:00,WARN,order-service.synthetic,Container memory pressure warning,trace-660069
+LOG-5385,INC-1035,payment-service,2026-10-18T13:10:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-513160
+LOG-5386,INC-1036,order-service,2026-10-18T15:30:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-691807
+LOG-5387,INC-1037,inventory-service,2026-10-19T18:50:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-128418
+LOG-5388,INC-1038,payment-service,2026-10-19T12:10:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-773971
+LOG-5389,INC-1039,payment-service,2026-10-20T12:30:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-242291
+LOG-5390,INC-1040,inventory-service,2026-10-20T15:50:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-290556
+LOG-5391,INC-1041,customer-service,2026-10-21T09:10:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-372793
+LOG-5392,INC-1042,customer-service,2026-10-21T12:30:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-443254
+LOG-5393,INC-1043,notification-service,2026-10-22T15:50:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-576786
+LOG-5394,INC-1044,order-service,2026-10-22T18:10:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-453894
+LOG-5395,INC-1045,payment-service,2026-10-23T11:30:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-391773
+LOG-5396,INC-1046,order-service,2026-10-23T14:50:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-364525
+LOG-5397,INC-1047,inventory-service,2026-10-24T18:10:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-593152
+LOG-5398,INC-1048,payment-service,2026-10-24T11:30:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-885408
+LOG-5399,INC-1049,payment-service,2026-10-25T14:50:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-154615
+LOG-5400,INC-1050,inventory-service,2026-10-25T18:10:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-335113
+LOG-5401,INC-1001,customer-service,2026-10-01T10:40:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-919182
+LOG-5402,INC-1002,customer-service,2026-10-01T14:00:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-142213
+LOG-5403,INC-1003,notification-service,2026-10-02T14:20:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-359295
+LOG-5404,INC-1004,order-service,2026-10-02T17:40:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-979995
+LOG-5405,INC-1005,payment-service,2026-10-03T11:00:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-751517
+LOG-5406,INC-1006,order-service,2026-10-03T14:20:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-350132
+LOG-5407,INC-1007,inventory-service,2026-10-04T17:40:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-596564
+LOG-5408,INC-1008,payment-service,2026-10-04T11:00:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-219946
+LOG-5409,INC-1009,payment-service,2026-10-05T14:20:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-328552
+LOG-5410,INC-1010,inventory-service,2026-10-05T16:40:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-833442
+LOG-5411,INC-1011,customer-service,2026-10-06T10:00:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-904150
+LOG-5412,INC-1012,customer-service,2026-10-06T13:20:00,ERROR,customer-service.synthetic,Could not initialise connection pool,trace-275939
+LOG-5413,INC-1013,notification-service,2026-10-07T16:40:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-736745
+LOG-5414,INC-1014,order-service,2026-10-07T20:00:00,WARN,order-service.synthetic,Container memory pressure warning,trace-853252
+LOG-5415,INC-1015,payment-service,2026-10-08T13:20:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-915573
+LOG-5416,INC-1016,order-service,2026-10-08T16:40:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-426147
+LOG-5417,INC-1017,inventory-service,2026-10-09T17:00:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-706794
+LOG-5418,INC-1018,payment-service,2026-10-09T10:20:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-427110
+LOG-5419,INC-1019,payment-service,2026-10-10T12:40:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-810250
+LOG-5420,INC-1020,inventory-service,2026-10-10T16:00:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-515922
+LOG-5421,INC-1021,customer-service,2026-10-11T09:20:00,ERROR,customer-service.synthetic,SQLTransientConnectionException: Connection acquisition timed out,trace-179688
+LOG-5422,INC-1022,customer-service,2026-10-11T12:40:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-824161
+LOG-5423,INC-1023,notification-service,2026-10-12T16:00:00,ERROR,notification-service.synthetic,Message processing retry limit reached,trace-354646
+LOG-5424,INC-1024,order-service,2026-10-12T19:20:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-831059
+LOG-5425,INC-1025,payment-service,2026-10-13T12:40:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-991597
+LOG-5426,INC-1026,order-service,2026-10-13T16:00:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-729577
+LOG-5427,INC-1027,inventory-service,2026-10-14T18:20:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-934904
+LOG-5428,INC-1028,payment-service,2026-10-14T11:40:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-920652
+LOG-5429,INC-1029,payment-service,2026-10-15T15:00:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-464069
+LOG-5430,INC-1030,inventory-service,2026-10-15T18:20:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-549186
+LOG-5431,INC-1031,customer-service,2026-10-16T08:40:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-172306
+LOG-5432,INC-1032,customer-service,2026-10-16T12:00:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-778998
+LOG-5433,INC-1033,notification-service,2026-10-17T15:20:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-113266
+LOG-5434,INC-1034,order-service,2026-10-17T18:40:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-962276
+LOG-5435,INC-1035,payment-service,2026-10-18T12:00:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-210665
+LOG-5436,INC-1036,order-service,2026-10-18T14:20:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-479781
+LOG-5437,INC-1037,inventory-service,2026-10-19T17:40:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-968962
+LOG-5438,INC-1038,payment-service,2026-10-19T11:00:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-841666
+LOG-5439,INC-1039,payment-service,2026-10-20T14:20:00,WARN,payment-service.synthetic,Upstream returned HTTP 429,trace-556641
+LOG-5440,INC-1040,inventory-service,2026-10-20T17:40:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-869440
+LOG-5441,INC-1041,customer-service,2026-10-21T11:00:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-745830
+LOG-5442,INC-1042,customer-service,2026-10-21T14:20:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-912270
+LOG-5443,INC-1043,notification-service,2026-10-22T17:40:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-587455
+LOG-5444,INC-1044,order-service,2026-10-22T20:00:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-965845
+LOG-5445,INC-1045,payment-service,2026-10-23T10:20:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-721254
+LOG-5446,INC-1046,order-service,2026-10-23T13:40:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-437960
+LOG-5447,INC-1047,inventory-service,2026-10-24T17:00:00,WARN,inventory-service.synthetic,Filesystem usage reached 95 percent,trace-971084
+LOG-5448,INC-1048,payment-service,2026-10-24T10:20:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-392477
+LOG-5449,INC-1049,payment-service,2026-10-25T13:40:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-355709
+LOG-5450,INC-1050,inventory-service,2026-10-25T17:00:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-697530
+LOG-5451,INC-1001,customer-service,2026-10-01T09:30:00,ERROR,customer-service.synthetic,HTTP 500 returned by /api/customer/orders,trace-452737
+LOG-5452,INC-1002,customer-service,2026-10-01T12:50:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-618317
+LOG-5453,INC-1003,notification-service,2026-10-02T16:10:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-290672
+LOG-5454,INC-1004,order-service,2026-10-02T19:30:00,WARN,order-service.synthetic,GC pause exceeded 1500ms,trace-322423
+LOG-5455,INC-1005,payment-service,2026-10-03T12:50:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-936587
+LOG-5456,INC-1006,order-service,2026-10-03T16:10:00,WARN,order-service.synthetic,Request queue size exceeded threshold,trace-456871
+LOG-5457,INC-1007,inventory-service,2026-10-04T19:30:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-725113
+LOG-5458,INC-1008,payment-service,2026-10-04T09:50:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-389688
+LOG-5459,INC-1009,payment-service,2026-10-05T13:10:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-110644
+LOG-5460,INC-1010,inventory-service,2026-10-05T15:30:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-300337
+LOG-5461,INC-1011,customer-service,2026-10-06T08:50:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-353080
+LOG-5462,INC-1012,customer-service,2026-10-06T12:10:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-526170
+LOG-5463,INC-1013,notification-service,2026-10-07T15:30:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-682144
+LOG-5464,INC-1014,order-service,2026-10-07T18:50:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-824156
+LOG-5465,INC-1015,payment-service,2026-10-08T12:10:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-777278
+LOG-5466,INC-1016,order-service,2026-10-08T15:30:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-614663
+LOG-5467,INC-1017,inventory-service,2026-10-09T18:50:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-931450
+LOG-5468,INC-1018,payment-service,2026-10-09T12:10:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-197573
+LOG-5469,INC-1019,payment-service,2026-10-10T14:30:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-332360
+LOG-5470,INC-1020,inventory-service,2026-10-10T17:50:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-825391
+LOG-5471,INC-1021,customer-service,2026-10-11T11:10:00,ERROR,customer-service.synthetic,SQLTransientConnectionException: Connection acquisition timed out,trace-421080
+LOG-5472,INC-1022,customer-service,2026-10-11T11:30:00,ERROR,customer-service.synthetic,Database authentication configuration invalid,trace-709805
+LOG-5473,INC-1023,notification-service,2026-10-12T14:50:00,ERROR,notification-service.synthetic,Kafka broker request timed out,trace-596249
+LOG-5474,INC-1024,order-service,2026-10-12T18:10:00,WARN,order-service.synthetic,Container memory pressure warning,trace-656711
+LOG-5475,INC-1025,payment-service,2026-10-13T11:30:00,WARN,payment-service.synthetic,Upstream dependency exceeded 5s timeout,trace-546173
+LOG-5476,INC-1026,order-service,2026-10-13T14:50:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-677124
+LOG-5477,INC-1027,inventory-service,2026-10-14T17:10:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-468900
+LOG-5478,INC-1028,payment-service,2026-10-14T10:30:00,ERROR,payment-service.synthetic,TLS handshake failed for upstream endpoint,trace-575786
+LOG-5479,INC-1029,payment-service,2026-10-15T13:50:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-421517
+LOG-5480,INC-1030,inventory-service,2026-10-15T17:10:00,ERROR,inventory-service.synthetic,Migration version does not match application expectation,trace-341736
+LOG-5481,INC-1031,customer-service,2026-10-16T10:30:00,ERROR,customer-service.synthetic,"HikariPool-1 - Connection is not available, request timed out after 30000ms",trace-856321
+LOG-5482,INC-1032,customer-service,2026-10-16T13:50:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-430876
+LOG-5483,INC-1033,notification-service,2026-10-17T17:10:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-878967
+LOG-5484,INC-1034,order-service,2026-10-17T20:30:00,WARN,order-service.synthetic,Container memory pressure warning,trace-899213
+LOG-5485,INC-1035,payment-service,2026-10-18T13:50:00,WARN,payment-service.synthetic,Circuit breaker opened for payment-provider,trace-294143
+LOG-5486,INC-1036,order-service,2026-10-18T13:10:00,WARN,order-service.synthetic,Tomcat request threads active at maximum,trace-326895
+LOG-5487,INC-1037,inventory-service,2026-10-19T16:30:00,WARN,inventory-service.synthetic,Log partition approaching capacity,trace-607719
+LOG-5488,INC-1038,payment-service,2026-10-19T09:50:00,ERROR,payment-service.synthetic,PKIX path building failed,trace-859782
+LOG-5489,INC-1039,payment-service,2026-10-20T13:10:00,WARN,payment-service.synthetic,Backoff retry scheduled,trace-897135
+LOG-5490,INC-1040,inventory-service,2026-10-20T16:30:00,ERROR,inventory-service.synthetic,Query failed due to missing column,trace-725780
+LOG-5491,INC-1041,customer-service,2026-10-21T09:50:00,WARN,customer-service.synthetic,Active database connections reached configured maximum,trace-205409
+LOG-5492,INC-1042,customer-service,2026-10-21T13:10:00,ERROR,customer-service.synthetic,Datasource URL validation failed,trace-410636
+LOG-5493,INC-1043,notification-service,2026-10-22T16:30:00,WARN,notification-service.synthetic,Consumer lag exceeded threshold,trace-478411
+LOG-5494,INC-1044,order-service,2026-10-22T18:50:00,WARN,order-service.synthetic,Heap usage exceeded 92 percent,trace-416950
+LOG-5495,INC-1045,payment-service,2026-10-23T12:10:00,ERROR,payment-service.synthetic,Payment gateway request timed out,trace-842411
+LOG-5496,INC-1046,order-service,2026-10-23T15:30:00,WARN,order-service.synthetic,Worker thread blocked waiting for downstream response,trace-232731
+LOG-5497,INC-1047,inventory-service,2026-10-24T18:50:00,ERROR,inventory-service.synthetic,Write operation failed: no space left on device,trace-147726
+LOG-5498,INC-1048,payment-service,2026-10-24T12:10:00,ERROR,payment-service.synthetic,SSLHandshakeException: certificate expired,trace-680238
+LOG-5499,INC-1049,payment-service,2026-10-25T15:30:00,WARN,payment-service.synthetic,Rate limit exceeded; retry-after header received,trace-831295
+LOG-5500,INC-1050,inventory-service,2026-10-25T15:50:00,ERROR,inventory-service.synthetic,SQLGrammarException: column not found,trace-768854
