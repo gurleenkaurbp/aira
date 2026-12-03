@@ -1,0 +1,21 @@
+# Python environments and generated files
+.venv/
+**/.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage*
+htmlcov/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Generated vector databases
+AIRA/backend/data/chroma/
+AIRA/backend/data/chroma_test/
