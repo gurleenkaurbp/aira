@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIRA Investigation Report",
+  "type": "object",
+  "required": [
+    "incident_id",
+    "summary",
+    "timeline",
+    "root_cause_status",
+    "confidence",
+    "hypotheses",
+    "evidence",
+    "recommendations",
+    "human_approval_required"
+  ],
+  "properties": {
+    "incident_id": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "timestamp",
+          "event",
+          "evidence_ids"
+        ],
+        "properties": {
+          "timestamp": {
+            "type": "string"
+          },
+          "event": {
+            "type": "string"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "root_cause_status": {
+      "type": "string",
+      "enum": [
+        "probable",
+        "insufficient_evidence",
+        "conflicting_evidence"
+      ]
+    },
+    "probable_root_cause": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "confidence_rationale": {
+      "type": "string"
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "hypothesis",
+          "supporting_evidence_ids",
+          "contradicting_evidence_ids"
+        ],
+        "properties": {
+          "hypothesis": {
+            "type": "string"
+          },
+          "supporting_evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "contradicting_evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "evidence_id",
+          "source_type",
+          "observation"
+        ],
+        "properties": {
+          "evidence_id": {
+            "type": "string"
+          },
+          "source_type": {
+            "type": "string"
+          },
+          "observation": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "action",
+          "requires_human_approval"
+        ],
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "requires_human_approval": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "human_approval_required": {
+      "type": "boolean",
+      "const": true
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

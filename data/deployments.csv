@@ -1,0 +1,31 @@
+deployment_id,service_name,version,environment,deployed_at,status,change_summary
+DEP-2001,customer-service,2.4.1,production-simulated,2026-10-01T10:30:00,SUCCESS,Customer order query and connection handling update.
+DEP-2002,order-service,1.2.1,production-simulated,2026-10-03T10:00:00,SUCCESS,Routine release for order-service; synthetic change set 2.
+DEP-2003,payment-service,1.3.2,production-simulated,2026-10-05T11:00:00,SUCCESS,Routine release for payment-service; synthetic change set 3.
+DEP-2004,inventory-service,1.4.0,production-simulated,2026-10-07T12:00:00,SUCCESS,Routine release for inventory-service; synthetic change set 4.
+DEP-2005,notification-service,1.5.1,production-simulated,2026-10-09T13:00:00,SUCCESS,Routine release for notification-service; synthetic change set 5.
+DEP-2006,customer-service,2.1.2,production-simulated,2026-10-11T14:00:00,SUCCESS,Routine release for customer-service; synthetic change set 6.
+DEP-2007,order-service,2.2.0,production-simulated,2026-10-13T15:00:00,SUCCESS,Routine release for order-service; synthetic change set 7.
+DEP-2008,payment-service,2.3.1,production-simulated,2026-10-15T09:00:00,ROLLED_BACK,Routine release for payment-service; synthetic change set 8.
+DEP-2009,inventory-service,2.4.2,production-simulated,2026-10-17T10:00:00,SUCCESS,Routine release for inventory-service; synthetic change set 9.
+DEP-2010,notification-service,2.5.0,production-simulated,2026-10-19T11:00:00,SUCCESS,Routine release for notification-service; synthetic change set 10.
+DEP-2011,customer-service,3.1.1,production-simulated,2026-10-21T12:00:00,SUCCESS,Routine release for customer-service; synthetic change set 11.
+DEP-2012,order-service,3.2.2,production-simulated,2026-10-23T13:00:00,SUCCESS,Routine release for order-service; synthetic change set 12.
+DEP-2013,payment-service,3.3.0,production-simulated,2026-10-25T14:00:00,SUCCESS,Routine release for payment-service; synthetic change set 13.
+DEP-2014,inventory-service,3.4.1,production-simulated,2026-10-27T15:00:00,SUCCESS,Routine release for inventory-service; synthetic change set 14.
+DEP-2015,notification-service,3.5.2,production-simulated,2026-10-29T09:00:00,ROLLED_BACK,Routine release for notification-service; synthetic change set 15.
+DEP-2016,customer-service,4.1.0,production-simulated,2026-10-31T10:00:00,SUCCESS,Routine release for customer-service; synthetic change set 16.
+DEP-2017,order-service,4.2.1,production-simulated,2026-11-02T11:00:00,SUCCESS,Routine release for order-service; synthetic change set 17.
+DEP-2018,payment-service,4.3.2,production-simulated,2026-11-04T12:00:00,SUCCESS,Routine release for payment-service; synthetic change set 18.
+DEP-2019,inventory-service,4.4.0,production-simulated,2026-11-06T13:00:00,SUCCESS,Routine release for inventory-service; synthetic change set 19.
+DEP-2020,notification-service,4.5.1,production-simulated,2026-11-08T14:00:00,SUCCESS,Routine release for notification-service; synthetic change set 20.
+DEP-2021,customer-service,5.1.2,production-simulated,2026-11-10T15:00:00,SUCCESS,Routine release for customer-service; synthetic change set 21.
+DEP-2022,order-service,5.2.0,production-simulated,2026-11-12T09:00:00,ROLLED_BACK,Routine release for order-service; synthetic change set 22.
+DEP-2023,payment-service,5.3.1,production-simulated,2026-11-14T10:00:00,SUCCESS,Routine release for payment-service; synthetic change set 23.
+DEP-2024,inventory-service,5.4.2,production-simulated,2026-11-16T11:00:00,SUCCESS,Routine release for inventory-service; synthetic change set 24.
+DEP-2025,notification-service,5.5.0,production-simulated,2026-11-18T12:00:00,SUCCESS,Routine release for notification-service; synthetic change set 25.
+DEP-2026,customer-service,6.1.1,production-simulated,2026-11-20T13:00:00,SUCCESS,Routine release for customer-service; synthetic change set 26.
+DEP-2027,order-service,6.2.2,production-simulated,2026-11-22T14:00:00,SUCCESS,Routine release for order-service; synthetic change set 27.
+DEP-2028,payment-service,6.3.0,production-simulated,2026-11-24T15:00:00,SUCCESS,Routine release for payment-service; synthetic change set 28.
+DEP-2029,inventory-service,6.4.1,production-simulated,2026-11-26T09:00:00,ROLLED_BACK,Routine release for inventory-service; synthetic change set 29.
+DEP-2030,notification-service,6.5.2,production-simulated,2026-11-28T10:00:00,SUCCESS,Routine release for notification-service; synthetic change set 30.

@@ -1,0 +1,6 @@
+service_name,display_name,technology,description
+customer-service,Customer Service,Spring Boot,orders and customer profile APIs
+order-service,Order Service,Spring Boot,order orchestration and persistence
+payment-service,Payment Service,Spring Boot,payment authorisation and capture
+inventory-service,Inventory Service,Spring Boot,stock reservation and availability
+notification-service,Notification Service,Python,email and event notifications
